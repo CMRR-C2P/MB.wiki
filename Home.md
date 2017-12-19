@@ -34,3 +34,14 @@ The intent of this section is to provide additional documentation and supporting
           IgnoreRFClipping = 1
 
     Note: This option will globally disable the "clipped RF pulse" warning popup. It is **strongly** recommended to not disable this popup, since multi-band pulses can easily exceed the available transmitter voltage, and in this case the system will silently run the acquisition at maximum voltage, which may yield a much lower flip angle than expected. Only use this option for testing, e.g. on UHF pTX systems.
+
+* Additional variant-specific advanced sequence options can be unlocked by creating and editing files named **cmrr_mbep2d_bold.ini**, **cmrr_mbep2d_diff.ini**, and **cmrr_mbep2d_se.ini** in the customer sequence directory. Settings added to these files will only apply to the named sequence variant. These files use the basic Windows ini-file syntax.
+
+  ***Use these options at your own risk!***
+
+  * User-specified minimum base resolution (allowed values: 32-64)
+
+            [Limits]
+            MinBaseResolution = 32
+
+    Note: By default (since R016), the minimum base resolution is 64. Any value lower than this seems to cause instabilities in the user interface such as not being able to select FOV phase % values of 100% for certain protocols. A value for this parameter outside of the range [32,64] will not be accepted.
