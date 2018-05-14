@@ -2,7 +2,26 @@
 
 The intent of this section is to provide additional documentation and supporting tools for "advanced" users.
 
+##  Physiology log file format
+
 * [Sample MATLAB code for reading the new physiology log files](https://github.com/CMRR-C2P/MB/blob/master/readCMRRPhysio.m)
+
+## Extra shadowy shadow header parameters
+
+### Diffusion
+
+In the "Phoenix" shadow header (text protocol), the following diffusion parameters are recorded (these are otherwise shown in a tooltip when editing a protocol):
+
+* `sSpecPara.dSpecLipidSupprBandwidth`: small delta (for monopolar scheme only)
+* `sSpecPara.dSpecLipidSupprDeltaPos`: big DELTA (for monopolar scheme only)
+* `sSpecPara.dSpecWaterSupprBandwidth`: estimated b-value of spoiler gradients (played for "b=0" scans)
+
+### MB RF phase scrambling
+
+* `sIR.adFree[]`: the inter-band phase offsets used if MB RF phase scrambling is enabled
+
+## Advanced sequence options
+
 * Some advanced sequence options can be unlocked by creating and editing a file named **MBAdvancedSettings.ini** in the customer sequence directory. This file uses the basic Windows ini-file syntax.
 
   ***Use these options at your own risk!***
