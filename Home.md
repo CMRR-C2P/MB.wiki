@@ -5,6 +5,7 @@ The intent of this section is to provide additional documentation and supporting
 ##  Physiology log file format
 
 * Sample code for reading the new physiology log files [[MATLAB](https://github.com/CMRR-C2P/MB/blob/master/readCMRRPhysio.m), [Python](https://github.com/CMRR-C2P/MB/blob/master/readCMRRPhysio.py)]
+* Support for reading the physiology data is also integrated in the [BIDScoin toolbox](https://github.com/Donders-Institute/bidscoin)
 
 ## Extra shadowy shadow header parameters
 
