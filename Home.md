@@ -4,7 +4,7 @@ The intent of this section is to provide additional documentation and supporting
 
 ##  Physiology log file format
 
-* [Sample MATLAB code for reading the new physiology log files](https://github.com/CMRR-C2P/MB/blob/master/readCMRRPhysio.m)
+* Sample code for reading the new physiology log files [[MATLAB](https://github.com/CMRR-C2P/MB/blob/master/readCMRRPhysio.m), [Python](https://github.com/CMRR-C2P/MB/blob/master/readCMRRPhysio.py)]
 
 ## Extra shadowy shadow header parameters
 
