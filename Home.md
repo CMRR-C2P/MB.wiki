@@ -48,6 +48,13 @@ In the "Phoenix" shadow header (text protocol), the following diffusion paramete
 
     Note: This option will automatically increase the number of acquired slices by the specified factor, otherwise keeping the slice FoV, TR, etc. constant. For example, to acquire 180 1mm slices, prescribe 90 2mm slices and set this parameter to 2. If the Mosaic matrix size limit is exceeded (4096x4096 on UHF; 2048x2048 otherwise), reconstruction will crash. This option is only unofficially supported for VB17A/UHF.
 
+  * Allow "forbidden" options (R017 and newer)
+
+          [MultiBand]
+          AllowForbiddenOptions = 1
+
+    Note: This option will open up options in the UI for features that are considered unstable. Be **very** careful when using this option: the "forbidden" options are disabled by default because they are strongly suspected of causing system instability—including but not limited to producing incorrect data, crashing the scanner, etc.
+
   * Ignore clipped RF pulse warning
 
           [SeqDebug]
