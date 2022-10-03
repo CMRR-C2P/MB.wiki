@@ -55,6 +55,20 @@ In the "Phoenix" shadow header (text protocol), the following diffusion paramete
 
     Note: This option will open up options in the UI for features that are considered unstable. Be **very** careful when using this option: the "forbidden" options are disabled by default because they are strongly suspected of causing system instability—including but not limited to producing incorrect data, crashing the scanner, etc.
 
+  * Additional "sparse TR" schemes
+
+          [MultiBand]
+          SparseTRSchemes = 1
+
+    Note: When the "Sparse TR acq." option is in use, this option will allow for customizing the "sparse TR" or "silent" acquisition mode. The default option (0) is not entirely silent, but it best preserves the steady state (the slice select, slice refocus, and fat saturation spoiler gradients are still present and will make some noise). Option (2) disables all but the slice select gradient—this could result in image artifacts for some protocols. Option (1) is not recommended—it will disable everything during the "silent" period and not preserve the steady state.
+
+  * Free(er) selection of RF pulse shapes
+
+          [MultiBand]
+          FreeRFPulseShape = 1
+
+    Note: This option will open up additional options for the RF excitation and (if present) refocusing pulses, including user-defined sinc, HSN, and GOIA pulses. Please take great care with this option, as it is easy to define parameters here that will never be able to produce usable images.
+
   * Ignore clipped RF pulse warning
 
           [SeqDebug]
