@@ -69,6 +69,13 @@ In the "Phoenix" shadow header (text protocol), the following diffusion paramete
 
     Note: This option will open up additional options for the RF excitation and (if present) refocusing pulses, including user-defined sinc, HSN, and GOIA pulses. Please take great care with this option, as it is easy to define parameters here that will never be able to produce usable images.
 
+  * Acquire noise reference scans (no RF excitation)
+
+          [MultiBand]
+          EPINoiseScan = 1
+
+    Note: This will unlock the "EPI noise scans" option, which can be used to acquire a number of "noise reference" scans at the end of the series with no RF excitation. This parameter is not updated automatically when changing the number of measurements, so beware it can inadvertently be set in a way that only noise is acquired for an entire series.
+
   * Ignore clipped RF pulse warning
 
           [SeqDebug]
