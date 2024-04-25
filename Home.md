@@ -6,7 +6,7 @@ The intent of this section is to provide additional documentation and supporting
 
 * Please carefully follow the installation instructions included with the sequence archive, and only attempt to install using the provided installer program.
 * Normally it is possible to upgrade or downgrade between different versions by simply running the installer program. If you encounter any strange issues, however, a cleanup tool is available to uninstall any previously installed versions. After running the cleanup tool proceed to running the installer for your desired version. **Note the current version of the cleanup tool is only intended for use on VD/VE systems.**
-http://www.cmrr.umn.edu/multiband/CLEAN_UNINSTALL_CMRR_MB_EPI.exe
+https://www.cmrr.umn.edu/multiband/CLEAN_UNINSTALL_CMRR_MB_EPI.exe
 
 ## Physiology log file format
 
