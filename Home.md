@@ -23,6 +23,8 @@ In the "Phoenix" shadow header (text protocol), the following diffusion paramete
 * `sSpecPara.dSpecLipidSupprBandwidth`: small delta (for monopolar scheme only)
 * `sSpecPara.dSpecLipidSupprDeltaPos`: big DELTA (for monopolar scheme only)
 * `sSpecPara.dSpecWaterSupprBandwidth`: estimated b-value of spoiler gradients (played for "b=0" scans)
+* `sSpecPara.dSpecWaterSupprDeltaPos `: (since R017pre9) maximum diffusion gradient amplitude allowed by the system
+* `sSpecPara.dNOEFlipAngle`: (since R017pre9) maximum diffusion gradient amplitude used in this protocol
 
 ### MB RF phase scrambling
 
