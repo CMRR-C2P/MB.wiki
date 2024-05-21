@@ -92,12 +92,19 @@ In the "Phoenix" shadow header (text protocol), the following diffusion paramete
 
     Note: This option will globally disable the "clipped RF pulse" warning popup. It is **strongly** recommended to not disable this popup, since multi-band pulses can easily exceed the available transmitter voltage, and in this case the system will silently run the acquisition at maximum voltage, which may yield a much lower flip angle than expected. Only use this option for testing, e.g. on UHF pTX systems.
 
-  * Enable GPA balance model
+  * Enable GPA balance model (R017pre9 and newer)
 
           [SeqDebug]
           DisableGPABalance = 0
 
     Note: By default the GPA balance model checks are disabled. Setting this option to 0 will allow GPA balance model checks in the diffusion and spin echo modules on systems where the GPA balance model is supported. This will proactively reduce maximum gradient amplitude and increase TE/TR based on the specific protocol in an attempt to avoid GPA errors (possibly very conservatively).
+
+  * Disable B1 control loop (R017pre9 and newer)
+
+          [SeqDebug]
+          DisableB1ControlLoop = 1
+
+    Note: Since R017pre9, the B1 control loop is only enabled in the diffusion sequence for VE and XA software versions XA60 and earlier. Starting in XA61 it is also enabled for BOLD. Setting this option to 1 can be used for troubleshooting to disable it entirely for all sequence variants on any software version.
 
 * Additional variant-specific advanced sequence options can be unlocked by creating and editing files named **cmrr_mbep2d_bold.ini**, **cmrr_mbep2d_diff.ini**, and **cmrr_mbep2d_se.ini** in the customer sequence directory. Settings added to these files will only apply to the named sequence variant. These files use the basic Windows ini-file syntax.
 
