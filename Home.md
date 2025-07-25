@@ -104,7 +104,7 @@ In the "Phoenix" shadow header (text protocol), the following diffusion paramete
           [SeqDebug]
           DisableB1ControlLoop = 1
 
-    Note: Since R017pre9, the B1 control loop is only enabled in the diffusion sequence for VE and XA software versions XA60 and earlier. Starting in XA61 it is also enabled for BOLD. Setting this option to 1 can be used for troubleshooting to disable it entirely for all sequence variants on any software version.
+    Note: Since R017pre9, for software versions XA60A and older, the B1 control loop is only enabled in the diffusion sequence. Starting with XA61A it is also enabled for BOLD and SE. Setting this option to 1 can be used for troubleshooting to disable it entirely for all sequence variants on any software version. The "Disable B1 control loop" UI checkbox can otherwise be used to disable it on a per-protocol basis if this ini file option is not set to 1.
 
 * Additional variant-specific advanced sequence options can be unlocked by creating and editing files named **cmrr_mbep2d_bold.ini**, **cmrr_mbep2d_diff.ini**, and **cmrr_mbep2d_se.ini** in the customer sequence directory. Settings added to these files will only apply to the named sequence variant. These files use the basic Windows ini-file syntax.
 
