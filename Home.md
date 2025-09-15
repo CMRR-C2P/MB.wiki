@@ -85,6 +85,13 @@ In the "Phoenix" shadow header (text protocol), the following diffusion paramete
 
     Note: This will unlock the "EPI noise scans" option, which can be used to acquire a number of "noise reference" scans at the end of the series with no RF excitation. This parameter is not updated automatically when changing the number of measurements, so beware it can inadvertently be set in a way that only noise is acquired for an entire series.
 
+  * Allow manual diffusion delta/DELTA configuration (R017pre13 and newer)
+
+          [MultiBand]
+          DiffUserDefinedDelta = 1
+
+    Note: This will unlock UI options to manually manipulate the diffusion small and big delta parameters. This will likely cause problems with the automatic TE/b-value optimization which will lead to strange problems throughout the UI such as grayed-out and locked parameters. It should only be enabled by advanced users. Use at your own risk for testing purposes only.
+
   * Ignore clipped RF pulse warning
 
           [SeqDebug]
